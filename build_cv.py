@@ -481,7 +481,9 @@ def build_docx(profile, cv, short=False, two_page=False, n_journals=None):
         for c in items:
             p = para(doc, size=10, num=NUM_DASH, align="left")
             write_authors(p, c["authors"])
-            run(p, f' “{c["title"]}” {c["venue"]}, {c["location"]}, {c["date"]}.')
+            # 날짜(예: Dec. 7-11, 2026)는 줄바꿈되지 않게 공백은 U+00A0, 하이픈은 U+2011 로 바꾼다
+            date = c["date"].replace(" ", " ").replace("-", "‑")
+            run(p, f' “{c["title"]}” {c["venue"]}, {c["location"]}, {date}.')
             if c.get("note"):
                 run(p, f' {c["note"]}.', italic=True)
 

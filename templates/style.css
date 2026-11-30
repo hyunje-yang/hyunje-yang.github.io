@@ -423,6 +423,8 @@ footer .base span{display:block; line-height:1.7}
 /* Teaching and Mentoring: 기관 · 기간 줄. 좁은 화면에서는 기관 뒤에서 줄을 바꾸고, 기간은 끊지 않는다 */
 .entry-head .meta{display:block; margin-top:2px; font-style:italic; font-size:15px; color:#4a4a4a}
 .entry-head .meta .nowrap{white-space:nowrap}
+/* 학회 발표 날짜(예: Dec. 7-11, 2026)는 하이픈에서 끊지 않는다 */
+.reflist .cdate{white-space:nowrap}
 /* Teaching and Mentoring: 자동 반복 영상 (소리 없음) */
 .clip{margin:12px 0 4px; max-width:340px}
 .clip video{display:block; width:100%; height:auto; border:1px solid #b5b5b5; background:#000}

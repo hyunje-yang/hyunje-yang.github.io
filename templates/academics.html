@@ -64,7 +64,7 @@
     <li>
       {{ c.authors | bold_me }}
       <span class="ttl">&ldquo;{{ c.title }}&rdquo;</span>
-      {{ c.venue }}, {{ c.location }}, {{ c.date | bold_year }}.{% if c.note %} <span class="muted">{{ c.note }}.</span>{% endif %}
+      {{ c.venue }}, {{ c.location }}, <span class="cdate">{{ c.date | bold_year }}</span>.{% if c.note %} <span class="muted">{{ c.note }}.</span>{% endif %}
     </li>
   {%- endfor %}
   </ol>
@@ -75,7 +75,7 @@
     <li>
       {{ c.authors | bold_me }}
       <span class="ttl">&ldquo;{{ c.title }}&rdquo;</span>
-      {{ c.venue }}, {{ c.location }}, {{ c.date | bold_year }}.{% if c.note %} <span class="muted">{{ c.note }}.</span>{% endif %}
+      {{ c.venue }}, {{ c.location }}, <span class="cdate">{{ c.date | bold_year }}</span>.{% if c.note %} <span class="muted">{{ c.note }}.</span>{% endif %}
     </li>
   {%- endfor %}
   </ol>
